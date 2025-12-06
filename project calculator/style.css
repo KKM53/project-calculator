@@ -1,0 +1,81 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background: #f0f0f0; /* Light gray background */
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    background: #3a4452; /* Darker background for the calculator body */
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.2);
+}
+
+#display {
+    width: 100%;
+    height: 60px;
+    margin-bottom: 20px;
+    padding: 10px;
+    background: #e8e9ea;
+    border: none;
+    border-radius: 10px;
+    text-align: right;
+    font-size: 2.5em;
+    color: #333;
+    box-sizing: border-box;
+    pointer-events: none; /* Make the input field not selectable by click */
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 60px;
+    border: none;
+    border-radius: 10px;
+    background: #5e6878; /* Default button color */
+    color: white;
+    font-size: 1.5em;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #6c788a;
+}
+
+.operator {
+    background: #fa8249; /* Orange color for operators */
+}
+
+.operator:hover {
+    background: #f07037;
+}
+
+.equal {
+    grid-column: span 1;
+    background: #2ec1ac; /* Green color for equals button */
+}
+
+.equal:hover {
+    background: #259f8c;
+}
+
+.zero {
+    grid-column: span 1; /* Keep '0' as a single-span button */
+}
+
+.clear, .backspace {
+    background: #c34343; /* Red color for clear/delete */
+}
+
+.clear:hover, .backspace:hover {
+    background: #a93a3a;
+}
